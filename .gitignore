@@ -1,0 +1,43 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.elc
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Entornos Virtuales ---
+.venv/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# --- IDEs y Editores (PyCharm / VS Code) ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- Sistema Operativo ---
+Thumbs.db
+Desktop.ini
+.DS_Store
